@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0; padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #012f4a 0%, #014a75 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  color: #f0f4f8;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url('https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1470&q=80') no-repeat center/cover;
+  filter: blur(12px) brightness(0.5);
+  z-index: 0;
+  transition: filter 0.5s ease;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  background: rgba(255 255 255 / 0.1);
+  border-radius: 35px;
+  box-shadow: 0 10px 50px rgba(1, 47, 74, 0.7);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1.8px solid rgba(255 255 255 / 0.25);
+  padding: 70px 80px;
+  width: 500px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.container:hover {
+  transform: scale(1.03);
+  box-shadow: 0 18px 60px rgba(1, 47, 74, 0.9);
+}
+
+h2 {
+  font-weight: 700;
+  letter-spacing: 5px;
+  font-size: 42px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  color: #b8d4f8;
+  text-shadow: 0 0 12px rgba(24, 52, 87, 0.9);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+}
+
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 22px 24px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(255 255 255 / 0.18);
+  color: #e0e6ef;
+  font-size: 20px;
+  font-weight: 500;
+  outline: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: inset 0 0 6px rgba(0, 25, 70, 0.8);
+}
+input[type="text"]::placeholder,
+input[type="password"]::placeholder {
+  color: rgba(224, 230, 239, 0.6);
+  font-style: italic;
+  transition: opacity 0.3s ease;
+}
+input[type="text"]:focus,
+input[type="password"]:focus {
+  background: rgba(255 255 255 / 0.35);
+  color: #012f4a;
+  box-shadow: 0 0 12px 3px #014a75;
+}
+input[type="text"]:focus::placeholder,
+input[type="password"]:focus::placeholder {
+  opacity: 0.3;
+}
+
+label {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: rgba(224, 230, 239, 0.6);
+  font-weight: 400;
+  font-size: 15px;
+  transition: 0.3s ease all;
+  user-select: none;
+}
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  top: -12px;
+  font-size: 13px;
+  color: #014a75;
+  background: rgba(255 255 255 / 0.12);
+  padding: 0 8px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+button {
+  padding: 22px;
+  border-radius: 22px;
+  border: none;
+  background: linear-gradient(135deg, #013f6a, #0160a5);
+  color: #e0e6ef;
+  font-weight: 700;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(1, 64, 106, 0.9);
+  transition: background 0.4s ease, transform 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+button:hover {
+  background: linear-gradient(135deg, #0160a5, #013f6a);
+  transform: scale(1.07);
+  box-shadow: 0 15px 45px rgba(1, 96, 165, 1);
+}
+button:active {
+  transform: scale(0.95);
+}
+
+.footer-text {
+  margin-top: 28px;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(224, 230, 239, 0.85);
+  text-shadow: 0 0 5px rgba(0,0,0,0.3);
+  letter-spacing: 0.5px;
+}
+
+.error-message {
+  background-color: rgba(255, 0, 0, 0.2);
+  color: #ff4d4d;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(255, 0, 0, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 50px 30px;
+  }
+  h2 {
+    font-size: 32px;
+    letter-spacing: 3px;
+  }
+  input[type="text"], input[type="password"] {
+    font-size: 18px;
+    padding: 18px 20px;
+  }
+  button {
+    font-size: 18px;
+    padding: 18px;
+  }
+}

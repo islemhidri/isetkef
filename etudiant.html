@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISET Kef — Étudiant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Styles spécifiques à la page étudiant (si tu veux, tu peux les transférer dans styles.css) */
+    .container { max-width:1200px; margin:40px auto; padding:20px; }
+    .hero { display:flex; gap:24px; align-items:center; }
+    .hero-card { flex:1; padding:28px; }
+    .hero-media { width:420px; }
+    .media-slider img{ width:100%; height:250px; object-fit:cover; border-radius:12px; }
+    .section-title{ font-size:1.25rem; margin-bottom:12px; font-weight:700; }
+    .grid-3{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .info-list{ list-style:none; padding:0; margin:0; }
+    .info-list li{ padding:8px 0; border-bottom:1px dashed rgba(255,255,255,0.06); }
+    .program-table{ width:100%; border-collapse:collapse; }
+    .program-table th, .program-table td{ padding:12px 8px; text-align:left; border-bottom:1px solid rgba(255,255,255,0.04); }
+    .actions-row{ display:flex; gap:12px; margin-top:12px; }
+    .btn.secondary{ background:transparent; border:1px solid rgba(255,255,255,0.12); }
+    .cards-row{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:16px; }
+    .faq{ margin-top:16px; }
+    @media (max-width:900px){ .hero{ flex-direction:column-reverse; } .hero-media{ width:100%; } .grid-3{ grid-template-columns:1fr; } .cards-row{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="bg-visual"></div>
+
+  <header class="header">
+    <div class="logo">Institut Supérieur des Études Technologiques de Kef</div>
+    <nav class="nav">
+      <a href="proj.html">Accueil</a>
+      <a href="formations.html">Formations</a>
+      <a href="enseignants.html">Enseignants</a>
+      <a href="etudiant.html" class="active">Vie Étudiante</a>
+      <a class="cta" href="#">Connexion</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card glass">
+        <h1>Vie Étudiante — <span>ISET Kef</span></h1>
+        <p>Ressources, services et informations utiles pour tous les étudiants : inscription, emplois du temps, bourses, stages et poursuite d'études.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#services">Voir les services</a>
+          <a class="btn secondary" href="#programmes">Programmes & Masters</a>
+        </div>
+      </div>
+
+      <div class="hero-media glass">
+        <div class="media-slider">
+          <div class="slide"><img src="https://image.free-apply.com/gallery/l/uni/gallery/lg/1078800073/93e9b137ca7033e9cec5e44eb852067643d49255.jpg?s=640" alt="Campus"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services étudiants -->
+    <section id="services" class="glass" style="margin-top:28px; padding:20px;">
+      <h2 class="section-title">Services pour les étudiants</h2>
+      <div class="grid-3">
+        <article class="feature">
+          <h3>Inscription & Scolarité</h3>
+          <ul class="info-list">
+            <li>Procédure d'inscription annuelle (préinscription en ligne + dépôt dossier au secrétariat)</li>
+            <li>Calendrier universitaire & dates des examens</li>
+            <li>Contacts : <strong>secrétariat@isetkef.tn</strong> / Tél : <strong>+216 78 23 80 01</strong></li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <h3>Bourses & Aides</h3>
+          <ul class="info-list">
+            <li>Information sur les bourses nationales et aides sociales</li>
+            <li>Dossier à déposer au service social de l'ISET</li>
+            <li>Liens utiles et formulaires PDF téléchargeables</li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <h3>Stages & Emplois</h3>
+          <ul class="info-list">
+            <li>Offres de stage mises à jour par le bureau des relations entreprises</li>
+            <li>Aide à la rédaction de CV et préparation aux entretiens</li>
+            <li>Plateformes partenaires et entreprises locales (Kef, Tunis)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Programmes & Masters -->
+    <section id="programmes" class="glass" style="margin-top:28px; padding:20px;">
+      <h2 class="section-title">Formations disponibles</h2>
+      <p>À l'ISET Kef, les filières principales (licences professionnelles) comprennent :</p>
+      <table class="program-table">
+        <thead>
+          <tr><th>Cycle</th><th>Filières / Parcours</th><th>Durée</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Licence Professionnelle</td><td>Informatique (Systèmes d'Information, Réseaux & Télécoms, Génie Logiciel)</td><td>3 ans / 4 semestres pro</td></tr>
+          <tr><td>Licence Professionnelle</td><td>Gestion (Gestion d'Entreprises, Finance, Marketing)</td><td>3 ans</td></tr>
+          <tr><td>Licence Professionnelle</td><td>Mécanique & Electronique (Maintenance, Conception)</td><td>3 ans</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:12px;">
+        <h3>Masters — (Remarque)</h3>
+        <p>Les masters reconnus sont gérés par les universités partenaires et les instituts supérieurs. Ci‑dessous une liste type (à titre indicatif) — je peux récupérer la liste officielle pour ISET Kef si tu veux :</p>
+        <ul>
+          <li>Master en Informatique (Systèmes d'Information)</li>
+          <li>Master en Génie Informatique / Logiciels</li>
+          <li>Master en Gestion / Management</li>
+          <li>Master en Électronique ou Télécommunications</li>
+        </ul>
+        <div class="actions-row">
+          <button class="btn primary" onclick="alert('Je peux aller chercher la liste officielle et la mettre à jour si tu veux.')">Récupérer la liste officielle</button>
+          <a class="btn secondary" href="#contact">Contact Administration</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ressources et Téléchargements -->
+    <section class="glass" style="margin-top:28px; padding:20px;">
+      <h2 class="section-title">Ressources utiles</h2>
+      <div class="cards-row">
+        <div class="card glass">
+          <h4>Emplois du temps & Examens</h4>
+          <p>Télécharge le planning semestriel et les convocations d'examen (PDF).</p>
+          <p><a href="#">Télécharger le planning (PDF)</a></p>
+        </div>
+        <div class="card glass">
+          <h4>Guides étudiants</h4>
+          <p>Guide de l'étudiant, règlement intérieur, modèles de lettres.</p>
+          <p><a href="#">Télécharger les guides</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="glass faq" style="margin-top:28px; padding:20px;">
+      <h2 class="section-title">FAQ / Questions fréquentes</h2>
+      <details>
+        <summary>Comment m'inscrire à l'ISET ?</summary>
+        <p>Préinscription en ligne (si disponible), puis dépôt du dossier au secrétariat. Vérifier le calendrier chaque année.</p>
+      </details>
+      <details>
+        <summary>Où trouver les offres de stages ?</summary>
+        <p>Au bureau des relations entreprises et sur le panneau d'affichage en ligne / intranet.</p>
+      </details>
+      <details>
+        <summary>Comment postuler pour une bourse ?</summary>
+        <p>Se renseigner au service social et préparer le dossier demandé (copies des pièces, justificatifs de revenus...).</p>
+      </details>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact glass" style="margin-top:28px; padding:20px;">
+      <h3>Contact Administration</h3>
+      <p>Téléphone : <strong>+216 78 23 80 01 / +216 78 23 80 32</strong></p>
+      <p>Email : <strong><a href="mailto:isetkf@isetkf.rnu.tn">isetkf@isetkf.rnu.tn</a></strong></p>
+      <p>Adresse : Campus Universitaire - Boulifa, 7100 Le Kef.</p>
+      <p style="margin-top:8px; font-size:0.95rem; opacity:0.9">Pour la liste officielle des masters ou tout renseignement précis, clique sur <strong>Récupérer la liste officielle</strong> ou dis‑moi et je vais chercher l'information.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer glass">
+    <div>© 2025 ISET Kef — Tous droits réservés</div>
+    <div class="socials">
+      <a href="https://www.facebook.com/isetdukef/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/explore/locations/118146138201577/iset-du-kef/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" id="linkedin-link">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>
